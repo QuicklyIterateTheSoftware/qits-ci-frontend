@@ -18,7 +18,7 @@
           "qits-via": {
             "artifact": "@qits/ui-components",
             "repository": "qits-ui-components-jslib",
-            "version": "2026.1129.1436"
+            "version": "2026.1201.91140"
           }
         }
       },
@@ -120,7 +120,7 @@
           "qits-via": {
             "artifact": "@qits/ui-components",
             "repository": "qits-ui-components-jslib",
-            "version": "2026.1129.1436"
+            "version": "2026.1201.91140"
           }
         }
       },
@@ -223,7 +223,7 @@
           "qits-via": {
             "artifact": "@qits/ui-components",
             "repository": "qits-ui-components-jslib",
-            "version": "2026.1129.1436"
+            "version": "2026.1201.91140"
           }
         }
       },
@@ -354,7 +354,7 @@
           "qits-via": {
             "artifact": "@qits/ui-components",
             "repository": "qits-ui-components-jslib",
-            "version": "2026.1129.1436"
+            "version": "2026.1201.91140"
           }
         }
       },
@@ -454,7 +454,7 @@
           "qits-via": {
             "artifact": "@qits/ui-components",
             "repository": "qits-ui-components-jslib",
-            "version": "2026.1129.1436"
+            "version": "2026.1201.91140"
           }
         }
       },
